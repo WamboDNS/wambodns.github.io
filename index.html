@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Denis Wambold</title>
-  <meta name="description" content="Personal website of Denis Wambold - LLM post-training, RL, and environments for cybersecurity tasks">
+  <meta name="description" content="Personal website of Denis Wambold - research on cybersecurity environments, autonomous vulnerability generation, and adversarial self-play">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -29,15 +29,18 @@
   </header>
 
   <main>
+    <section class="art hero" data-src="/art/adversarial.jpg" data-focus="0.1" role="img" aria-label="Hooded riders charging a wall of shield-bearing defenders in front of a radio tower, printed in two colors"></section>
+
     <div class="container">
       <div class="intro">
         <h1>Hi, I'm Denis</h1>
-        <p>I work on <strong>LLM post-training, reinforcement learning, and environments for cybersecurity tasks</strong>. Previously, I worked as a Security Engineer, completed my Master's at KIT, and was a Visiting Scholar at CMU.</p>
-        <p>Feel free to reach out on any platform!</p>
+        <p>I do research at <strong>Incalmo</strong>. Most of my days go into building cybersecurity environments, working on autonomous vulnerability generation, and designing adversarial self-play systems.</p>
+        <p>Before that I was a Security Engineer, did my Master's at KIT, and spent some time at CMU as a Visiting Scholar.</p>
+        <p>If any of this sounds interesting, reach out wherever you like.</p>
       </div>
 
       <section>
-        <h2>Recent</h2>
+        <h2 class="section-label">Recent</h2>
         <ul class="article-list">
           <li class="article-item">
             <a href="/blog/llm-rl/" class="article-title">Automated Robustness -- When LLMs attack themselves</a>
@@ -83,5 +86,6 @@
       localStorage.setItem('theme', newTheme);
     });
   </script>
+  <script src="/art.js"></script>
 </body>
 </html>
