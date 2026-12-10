@@ -555,7 +555,9 @@ hr {
     .article-content > * {
       animation: ink-in linear both;
       animation-timeline: view();
-      animation-range: entry 0% entry 55%;
+      /* fixed distance, not a % of the element: for blocks taller than the
+         viewport a % range spans most of a screen and leaves them blurred */
+      animation-range: entry 0 entry 7rem;
     }
 
     @keyframes ink-in {
